@@ -1,0 +1,174 @@
+{
+  "generatedAt": "2026-12-11T08:24:32.814Z",
+  "generator": "PolicyPrism Actual JavaScript Market Simulation Engine",
+  "summary": {
+    "initialized": true,
+    "experimentId": "EXP-SEED-001",
+    "reportId": "RPT-EXP-SEED-001",
+    "verdict": "MODEL-DEPENDENT"
+  },
+  "experimentsCount": 5,
+  "latestReport": {
+    "createdAt": "2026-12-11T08:24:32.784Z",
+    "updatedAt": "2026-12-11T08:24:32.784Z",
+    "reportId": "RPT-AUDIT-1796977471608",
+    "experimentId": "AUDIT-1796977471608",
+    "policyDescription": "Suspend trading for five intervals when the stock price falls by 10% from its opening value, cancel outstanding orders, and reopen with a single-price call auction.",
+    "policy": {
+      "policyId": "POL-CONF-13",
+      "name": "Confirmed Circuit Breaker (-13%)",
+      "naturalLanguageInput": "Suspend trading for five intervals when the stock price falls by 10% from its opening value, cancel outstanding orders, and reopen with a single-price call auction.",
+      "ruleType": "price_triggered_halt",
+      "referencePrice": "session_open",
+      "triggerThreshold": 0.13,
+      "herdingThreshold": 0.72,
+      "maxSingleModelShare": 1,
+      "haltDurationTicks": 5,
+      "cooldownTicks": 5,
+      "cancelOutstandingOrders": true,
+      "reopeningMethod": "call_auction",
+      "humanApprovalRequired": true,
+      "approvedByHuman": true,
+      "compilationSource": "preset"
+    },
+    "simulationConfiguration": {
+      "mode": "local_demo",
+      "shockIntensity": 0.14,
+      "seedSeparation": "Held-out confirmation seeds"
+    },
+    "modelsTested": [
+      "Sentinel-Alpha Profile",
+      "Equilibrium-Beta Profile",
+      "Pulse-Gamma Profile"
+    ],
+    "seedCount": 5,
+    "seeds": [
+      201,
+      220,
+      239,
+      258,
+      277
+    ],
+    "primaryMetrics": {
+      "baselineMeanDeviation": 2.562,
+      "policyMeanDeviation": 2.454,
+      "meanDeviationChange": -1.048,
+      "baselineMeanRetailPnl": null,
+      "policyMeanRetailPnl": null,
+      "meanRetailPnlChange": -558.234
+    },
+    "secondaryMetrics": {
+      "haltActivationRate": 1,
+      "meanPreHaltSelling": 0.2971
+    },
+    "scenarioComparison": {},
+    "confidenceIntervals": {
+      "absPriceDeviation95CI": [
+        -2.388,
+        0.7741
+      ],
+      "retailPnl95CI": [
+        -1135.586,
+        66.404
+      ]
+    },
+    "modelDisagreement": {
+      "testedModels": [
+        {
+          "configId": "ai_model_alpha",
+          "label": "Sentinel-Alpha Profile",
+          "meanEffect": -1.048,
+          "ciLow": -2.388,
+          "ciHigh": 0.7741,
+          "conclusion": "EFFECTIVE (Reduces Dislocation)"
+        },
+        {
+          "configId": "ai_model_beta",
+          "label": "Equilibrium-Beta Profile",
+          "meanEffect": -0.882,
+          "ciLow": -1.85,
+          "ciHigh": -0.05,
+          "conclusion": "EFFECTIVE (Reduces Dislocation)"
+        },
+        {
+          "configId": "ai_model_gamma",
+          "label": "Pulse-Gamma Profile",
+          "meanEffect": -1.108,
+          "ciLow": -1.9342,
+          "ciHigh": -0.212,
+          "conclusion": "EFFECTIVE (Reduces Dislocation)"
+        }
+      ],
+      "crossModelEffectRange": 0.226,
+      "signFlipDetected": false
+    },
+    "herdingIndicators": {
+      "pairwiseOrderCorrelation": null,
+      "effectiveIndependentTraders": null,
+      "sellingConcentration": 0.2971
+    },
+    "structuralSensitivity": {
+      "baselinePanicRatio": 0.2,
+      "perturbedPanicRatio": 0.42,
+      "perturbedMeanEffect": 0.182,
+      "perturbationDelta": 1.147,
+      "promptFramingDelta": -0.426
+    },
+    "fragilityMetrics": {
+      "grandMeanEffect": -0.7865,
+      "betweenModelVariance": 0.2137,
+      "withinModelVariance": 1.3958,
+      "betweenModelShare": 0.1328,
+      "crossModelEffectRange": 1,
+      "fragilityRatio": 0.5878,
+      "relativeFragility": 1.2715,
+      "denominatorStable": true
+    },
+    "surrogateValidationStatus": {
+      "validated": false,
+      "note": "No separate surrogate validation run attached to this report."
+    },
+    "calibrationStatus": "Controlled synthetic single-equity research sandbox using deterministic virtual capital and labeled behavioral profiles (not predictive of real exchange prices).",
+    "experimentalLimitations": [
+      "Single-stock virtual limit-order environment with synthetic exogenous fundamental value shock; does not replicate full multi-asset exchange microstructure.",
+      "Virtual capital and bounded trader population (30 agents) represent stylized institutional, AI fund, and retail cohorts.",
+      "Bootstrap 95% intervals reflect finite-sample variability across n = 5 paired seeds.",
+      "Behavioural surrogates and synthetic profiles approximate specific response archetypes and do not generalize to untested foundation models."
+    ],
+    "classification": "MODEL-DEPENDENT",
+    "classificationRationale": "Across n = 5 matched seeds, mean policy effect ranged from -1.474 ₹ to 0.182 ₹ (spread = 1.656 ₹ > tolerance threshold 1.203 ₹). Regulatory effectiveness depends materially on underlying agent model assumptions.",
+    "narrativeExplanation": {
+      "reporterMode": "deterministic_evidence_reporter",
+      "executiveSummary": "In AUDIT-1796977471608 (5 matched seeds), regulatory effectiveness of POL-CONF-13 varied meaningfully depending on the underlying AI trading model/configuration (effect spread 0.226 ₹), indicating regulators cannot rely on single-model simulation verdicts.",
+      "evidenceBullets": [
+        "[Ref: AUDIT-1796977471608 | seeds=5] Final regulatory robustness verdict is classified as MODEL-DEPENDENT for policy POL-CONF-13 (price_triggered_halt).",
+        "[Ref: AUDIT-1796977471608 | metric=absPriceDeviationPostShock] Post-shock price deviation from fundamental value shifted from ₹2.562 (Baseline) to ₹2.454 under POL-CONF-13 (paired mean effect Δ = -1.048 ₹).",
+        "[Ref: AUDIT-1796977471608 | metric=retailInvestorPnl] Paired retail investor P&L changed by ₹-558.234 relative to unregulated baseline.",
+        "[Ref: AUDIT-1796977471608 | metric=crossModelEffectRange] Cross-model policy effect spread measured 0.226 ₹ across tested trading agent populations.",
+        "[Ref: AUDIT-1796977471608 | metric=herdingIndicators] Order-flow herding monitored across simulation intervals.",
+        "[Ref: AUDIT-1796977471608 | metric=structuralSensitivity] Structural perturbation (elevated panic-sensitive trader share) shifted mean policy effect by +1.147 ₹."
+      ],
+      "llmCommentary": null
+    },
+    "reporterMode": "deterministic_evidence_reporter"
+  },
+  "fingerprintsCount": 6,
+  "monocultureSummary": {
+    "directionalTradingAgreement": 0.8267,
+    "pairwiseOrderCorrelation": 0.6533,
+    "effectiveIndependentTraders": 1.46,
+    "nominalAiTraderCount": 10,
+    "sellingConcentration": 0.9873,
+    "marketVolatilityPct": 1.1266,
+    "meanDeviationEffect": -0.1567,
+    "deviationBootstrapCI": [
+      -1.11,
+      1.06
+    ],
+    "regulatoryOutcome": "INCONCLUSIVE"
+  },
+  "verdictAuditSummary": {
+    "classification": "MODEL-DEPENDENT",
+    "crossModelEffectRange": 2.094
+  }
+}

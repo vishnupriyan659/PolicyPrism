@@ -1,0 +1,33 @@
+{
+  "name": "policyprism",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "PolicyPrism — Agentic AI-Powered Financial Regulatory Stress Testing and Robustness Analysis Platform (Team AURA)",
+  "workspaces": [
+    "client",
+    "server"
+  ],
+  "scripts": {
+    "dev": "concurrently -n SERVER,CLIENT -c cyan,teal \"npm run dev --workspace=server\" \"npm run dev --workspace=client\"",
+    "dev:server": "npm run dev --workspace=server",
+    "dev:client": "npm run dev --workspace=client",
+    "build": "npm run build --workspace=client",
+    "test": "npm run test --workspace=server",
+    "test:e2e": "node scripts/verifyFrontendPlaywright.js",
+    "seed": "npm run seed --workspace=server",
+    "tfy:verify": "node scripts/verifyTrueFoundryLive.js",
+    "db:verify": "node scripts/verifyMongoAndPersistence.js",
+    "experiment:cross-model": "node scripts/runCrossModelExperiment.js",
+    "mcp:stdio": "node server/src/mcp/stdioServer.js",
+    "pdf:agent-card": "node scripts/generateAgentCardPdf.js",
+    "start": "npm run start --workspace=server"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.0",
+    "playwright-core": "^1.66.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

@@ -1,0 +1,488 @@
+[
+  {
+    "memoryId": "MEM-1797081014281-47v6",
+    "createdAt": "2026-12-12T13:10:14.281Z",
+    "scopeKey": "PRISM-EQ::price_triggered_halt::shock_severe",
+    "traceId": "AUTO-1797081010185-Z8B",
+    "experimentId": "EXP-AUTO-1797081010185-Z8B",
+    "ruleType": "price_triggered_halt",
+    "shockIntensity": 0.14,
+    "testedParameter": "triggerThreshold",
+    "testedValues": [
+      0.07,
+      0.1,
+      0.14
+    ],
+    "bestValue": 0.1,
+    "bestEffect": -0.3067,
+    "weakScenarios": [
+      "Pre-halt magnet selling (32%) at shock=0.14"
+    ],
+    "policyViolations": [
+      "Pre-halt magnet effect observed (19 pre-halt selling spikes across 3 runs)"
+    ],
+    "modelFailurePatterns": [
+      "Cross-model directional sign flip detected across heterogeneous cohorts"
+    ],
+    "verdictClassification": "MODEL-DEPENDENT",
+    "summary": "Best triggerThreshold=0.1 (Δ=-0.3067 ₹; verdict=MODEL-DEPENDENT)."
+  },
+  {
+    "memoryId": "MEM-1797081057313-dyku",
+    "createdAt": "2026-12-12T13:10:57.313Z",
+    "scopeKey": "PRISM-EQ::price_triggered_halt::shock_severe",
+    "traceId": "AUTO-1797081052458-3IG",
+    "experimentId": "EXP-AUTO-1797081052458-3IG",
+    "ruleType": "price_triggered_halt",
+    "shockIntensity": 0.14,
+    "testedParameter": "triggerThreshold",
+    "testedValues": [
+      0.07,
+      0.1,
+      0.14
+    ],
+    "bestValue": 0.1,
+    "bestEffect": -0.3067,
+    "weakScenarios": [
+      "Pre-halt magnet selling (32%) at shock=0.14"
+    ],
+    "policyViolations": [
+      "Pre-halt magnet effect observed (19 pre-halt selling spikes across 3 runs)"
+    ],
+    "modelFailurePatterns": [],
+    "verdictClassification": "MODEL-DEPENDENT",
+    "summary": "Best triggerThreshold=0.1 (Δ=-0.3067 ₹; verdict=MODEL-DEPENDENT)."
+  },
+  {
+    "memoryId": "MEM-1797081063022-qm6z",
+    "createdAt": "2026-12-12T13:11:03.022Z",
+    "scopeKey": "PRISM-EQ::price_triggered_halt::shock_severe",
+    "traceId": "AUTO-1797081058413-Y43",
+    "experimentId": "EXP-AUTO-1797081058413-Y43",
+    "ruleType": "price_triggered_halt",
+    "shockIntensity": 0.14,
+    "testedParameter": "triggerThreshold",
+    "testedValues": [
+      0.088,
+      0.1,
+      0.115
+    ],
+    "bestValue": 0.115,
+    "bestEffect": -1.5433,
+    "weakScenarios": [
+      "Pre-halt magnet selling (32%) at shock=0.14"
+    ],
+    "policyViolations": [
+      "Pre-halt magnet effect observed (13 pre-halt selling spikes across 3 runs)"
+    ],
+    "modelFailurePatterns": [],
+    "verdictClassification": "MODEL-DEPENDENT",
+    "summary": "Best triggerThreshold=0.115 (Δ=-1.5433 ₹; verdict=MODEL-DEPENDENT)."
+  },
+  {
+    "memoryId": "MEM-1797082419424-elon",
+    "createdAt": "2026-12-12T13:33:39.424Z",
+    "scopeKey": "PRISM-EQ::price_triggered_halt::shock_severe",
+    "traceId": "AUTO-1797082411933-QW5",
+    "experimentId": "EXP-AUTO-1797082411933-QW5",
+    "ruleType": "price_triggered_halt",
+    "shockIntensity": 0.14,
+    "testedParameter": "triggerThreshold",
+    "testedValues": [
+      0.103,
+      0.115,
+      0.13
+    ],
+    "bestValue": 0.13,
+    "bestEffect": -1.5467,
+    "weakScenarios": [
+      "Pre-halt magnet selling (32%) at shock=0.14"
+    ],
+    "policyViolations": [
+      "Pre-halt magnet effect observed (14 pre-halt selling spikes across 3 runs)"
+    ],
+    "modelFailurePatterns": [
+      "Cross-model directional sign flip detected across heterogeneous cohorts"
+    ],
+    "verdictClassification": "MODEL-DEPENDENT",
+    "summary": "Best triggerThreshold=0.13 (Δ=-1.5467 ₹; verdict=MODEL-DEPENDENT)."
+  },
+  {
+    "memoryId": "MEM-1797082655808-sc18",
+    "createdAt": "2026-12-12T13:37:35.808Z",
+    "scopeKey": "PRISM-EQ::price_triggered_halt::shock_severe",
+    "traceId": "AUTO-1797082651600-YPJ",
+    "experimentId": "EXP-AUTO-1797082651600-YPJ",
+    "ruleType": "price_triggered_halt",
+    "shockIntensity": 0.14,
+    "testedParameter": "triggerThreshold",
+    "testedValues": [
+      0.07,
+      0.1,
+      0.14
+    ],
+    "bestValue": 0.1,
+    "bestEffect": -0.3067,
+    "weakScenarios": [
+      "Pre-halt magnet selling (32%) at shock=0.14"
+    ],
+    "policyViolations": [
+      "Pre-halt magnet effect observed (19 pre-halt selling spikes across 3 runs)"
+    ],
+    "modelFailurePatterns": [],
+    "verdictClassification": "MODEL-DEPENDENT",
+    "summary": "Best triggerThreshold=0.1 (Δ=-0.3067 ₹; verdict=MODEL-DEPENDENT)."
+  },
+  {
+    "memoryId": "MEM-1797082661138-7jil",
+    "createdAt": "2026-12-12T13:37:41.138Z",
+    "scopeKey": "PRISM-EQ::price_triggered_halt::shock_severe",
+    "traceId": "AUTO-1797082656923-8O7",
+    "experimentId": "EXP-AUTO-1797082656923-8O7",
+    "ruleType": "price_triggered_halt",
+    "shockIntensity": 0.14,
+    "testedParameter": "triggerThreshold",
+    "testedValues": [
+      0.088,
+      0.1,
+      0.115
+    ],
+    "bestValue": 0.115,
+    "bestEffect": -1.5433,
+    "weakScenarios": [
+      "Pre-halt magnet selling (32%) at shock=0.14"
+    ],
+    "policyViolations": [
+      "Pre-halt magnet effect observed (13 pre-halt selling spikes across 3 runs)"
+    ],
+    "modelFailurePatterns": [],
+    "verdictClassification": "MODEL-DEPENDENT",
+    "summary": "Best triggerThreshold=0.115 (Δ=-1.5433 ₹; verdict=MODEL-DEPENDENT)."
+  },
+  {
+    "memoryId": "MEM-1797084568139-fmur",
+    "createdAt": "2026-12-12T14:09:28.139Z",
+    "scopeKey": "PRISM-EQ::price_triggered_halt::shock_severe",
+    "traceId": "AUTO-1797084566232-JP7",
+    "experimentId": "EXP-AUTO-1797084566232-JP7",
+    "ruleType": "price_triggered_halt",
+    "shockIntensity": 0.14,
+    "testedParameter": "triggerThreshold",
+    "testedValues": [
+      0.103,
+      0.115,
+      0.13
+    ],
+    "bestValue": 0.13,
+    "bestEffect": -1.5467,
+    "weakScenarios": [
+      "Pre-halt magnet selling (32%) at shock=0.14"
+    ],
+    "policyViolations": [
+      "Pre-halt magnet effect observed (14 pre-halt selling spikes across 3 runs)"
+    ],
+    "modelFailurePatterns": [
+      "Cross-model directional sign flip detected across heterogeneous cohorts"
+    ],
+    "verdictClassification": "MODEL-DEPENDENT",
+    "summary": "Best triggerThreshold=0.13 (Δ=-1.5467 ₹; verdict=MODEL-DEPENDENT)."
+  },
+  {
+    "memoryId": "MEM-1797084679374-qtbx",
+    "createdAt": "2026-12-12T14:11:19.374Z",
+    "scopeKey": "PRISM-EQ::price_triggered_halt::shock_severe",
+    "traceId": "AUTO-1797084676000-O0J",
+    "experimentId": "EXP-AUTO-1797084676000-O0J",
+    "ruleType": "price_triggered_halt",
+    "shockIntensity": 0.14,
+    "testedParameter": "triggerThreshold",
+    "testedValues": [
+      0.118,
+      0.13,
+      0.145
+    ],
+    "bestValue": 0.13,
+    "bestEffect": -1.5467,
+    "weakScenarios": [
+      "Pre-halt magnet selling (32%) at shock=0.14"
+    ],
+    "policyViolations": [
+      "Pre-halt magnet effect observed (18 pre-halt selling spikes across 3 runs)"
+    ],
+    "modelFailurePatterns": [
+      "Cross-model directional sign flip detected across heterogeneous cohorts"
+    ],
+    "verdictClassification": "MODEL-DEPENDENT",
+    "summary": "Best triggerThreshold=0.13 (Δ=-1.5467 ₹; verdict=MODEL-DEPENDENT)."
+  },
+  {
+    "memoryId": "MEM-1797084945588-56bv",
+    "createdAt": "2026-12-12T14:15:45.588Z",
+    "scopeKey": "PRISM-EQ::price_triggered_halt::shock_severe",
+    "traceId": "AUTO-1797084939980-VV9",
+    "experimentId": "EXP-AUTO-1797084939980-VV9",
+    "ruleType": "price_triggered_halt",
+    "shockIntensity": 0.14,
+    "testedParameter": "triggerThreshold",
+    "testedValues": [
+      0.07,
+      0.1,
+      0.14
+    ],
+    "bestValue": 0.1,
+    "bestEffect": -0.3067,
+    "weakScenarios": [
+      "Pre-halt magnet selling (32%) at shock=0.14"
+    ],
+    "policyViolations": [
+      "Pre-halt magnet effect observed (19 pre-halt selling spikes across 3 runs)"
+    ],
+    "modelFailurePatterns": [],
+    "verdictClassification": "MODEL-DEPENDENT",
+    "summary": "Best triggerThreshold=0.1 (Δ=-0.3067 ₹; verdict=MODEL-DEPENDENT)."
+  },
+  {
+    "memoryId": "MEM-1797085076838-drm1",
+    "createdAt": "2026-12-12T14:17:56.838Z",
+    "scopeKey": "PRISM-EQ::price_triggered_halt::shock_severe",
+    "traceId": "AUTO-1797085068546-I3C",
+    "experimentId": "EXP-AUTO-1797085068546-I3C",
+    "ruleType": "price_triggered_halt",
+    "shockIntensity": 0.14,
+    "testedParameter": "triggerThreshold",
+    "testedValues": [
+      0.088,
+      0.1,
+      0.115
+    ],
+    "bestValue": 0.115,
+    "bestEffect": -1.5433,
+    "weakScenarios": [
+      "Pre-halt magnet selling (32%) at shock=0.14"
+    ],
+    "policyViolations": [
+      "Pre-halt magnet effect observed (13 pre-halt selling spikes across 3 runs)"
+    ],
+    "modelFailurePatterns": [
+      "Cross-model directional sign flip detected across heterogeneous cohorts"
+    ],
+    "verdictClassification": "MODEL-DEPENDENT",
+    "summary": "Best triggerThreshold=0.115 (Δ=-1.5433 ₹; verdict=MODEL-DEPENDENT)."
+  },
+  {
+    "memoryId": "MEM-1797085149539-bx76",
+    "createdAt": "2026-12-12T14:19:09.539Z",
+    "scopeKey": "PRISM-EQ::price_triggered_halt::shock_severe",
+    "traceId": "AUTO-1797085143613-5KO",
+    "experimentId": "EXP-AUTO-1797085143613-5KO",
+    "ruleType": "price_triggered_halt",
+    "shockIntensity": 0.14,
+    "testedParameter": "triggerThreshold",
+    "testedValues": [
+      0.07,
+      0.1,
+      0.14
+    ],
+    "bestValue": 0.1,
+    "bestEffect": -0.3067,
+    "weakScenarios": [
+      "Pre-halt magnet selling (32%) at shock=0.14"
+    ],
+    "policyViolations": [
+      "Pre-halt magnet effect observed (19 pre-halt selling spikes across 3 runs)"
+    ],
+    "modelFailurePatterns": [],
+    "verdictClassification": "MODEL-DEPENDENT",
+    "summary": "Best triggerThreshold=0.1 (Δ=-0.3067 ₹; verdict=MODEL-DEPENDENT)."
+  },
+  {
+    "memoryId": "MEM-1797085156027-f06n",
+    "createdAt": "2026-12-12T14:19:16.027Z",
+    "scopeKey": "PRISM-EQ::price_triggered_halt::shock_severe",
+    "traceId": "AUTO-1797085150973-LQ5",
+    "experimentId": "EXP-AUTO-1797085150973-LQ5",
+    "ruleType": "price_triggered_halt",
+    "shockIntensity": 0.14,
+    "testedParameter": "triggerThreshold",
+    "testedValues": [
+      0.088,
+      0.1,
+      0.115
+    ],
+    "bestValue": 0.115,
+    "bestEffect": -1.5433,
+    "weakScenarios": [
+      "Pre-halt magnet selling (32%) at shock=0.14"
+    ],
+    "policyViolations": [
+      "Pre-halt magnet effect observed (13 pre-halt selling spikes across 3 runs)"
+    ],
+    "modelFailurePatterns": [],
+    "verdictClassification": "MODEL-DEPENDENT",
+    "summary": "Best triggerThreshold=0.115 (Δ=-1.5433 ₹; verdict=MODEL-DEPENDENT)."
+  },
+  {
+    "memoryId": "MEM-1797089582114-42n6",
+    "createdAt": "2026-12-12T15:33:02.114Z",
+    "scopeKey": "PRISM-EQ::price_triggered_halt::shock_severe",
+    "traceId": "AUTO-1797089577874-J9K",
+    "experimentId": "EXP-AUTO-1797089577874-J9K",
+    "ruleType": "price_triggered_halt",
+    "shockIntensity": 0.14,
+    "testedParameter": "triggerThreshold",
+    "testedValues": [
+      0.103,
+      0.115,
+      0.13
+    ],
+    "bestValue": 0.13,
+    "bestEffect": -1.5467,
+    "weakScenarios": [
+      "Pre-halt magnet selling (32%) at shock=0.14"
+    ],
+    "policyViolations": [
+      "Pre-halt magnet effect observed (14 pre-halt selling spikes across 3 runs)"
+    ],
+    "modelFailurePatterns": [
+      "Cross-model directional sign flip detected across heterogeneous cohorts"
+    ],
+    "verdictClassification": "MODEL-DEPENDENT",
+    "summary": "Best triggerThreshold=0.13 (Δ=-1.5467 ₹; verdict=MODEL-DEPENDENT)."
+  },
+  {
+    "memoryId": "MEM-1797090053683-m7w3",
+    "createdAt": "2026-12-12T15:40:53.683Z",
+    "scopeKey": "PRISM-EQ::price_triggered_halt::shock_severe",
+    "traceId": "AUTO-1797090050115-VYT",
+    "experimentId": "EXP-AUTO-1797090050115-VYT",
+    "ruleType": "price_triggered_halt",
+    "shockIntensity": 0.14,
+    "testedParameter": "triggerThreshold",
+    "testedValues": [
+      0.118,
+      0.13,
+      0.145
+    ],
+    "bestValue": 0.13,
+    "bestEffect": -1.5467,
+    "weakScenarios": [
+      "Pre-halt magnet selling (32%) at shock=0.14"
+    ],
+    "policyViolations": [
+      "Pre-halt magnet effect observed (18 pre-halt selling spikes across 3 runs)"
+    ],
+    "modelFailurePatterns": [
+      "Cross-model directional sign flip detected across heterogeneous cohorts"
+    ],
+    "verdictClassification": "MODEL-DEPENDENT",
+    "summary": "Best triggerThreshold=0.13 (Δ=-1.5467 ₹; verdict=MODEL-DEPENDENT)."
+  },
+  {
+    "memoryId": "MEM-1797090545865-mysd",
+    "createdAt": "2026-12-12T15:49:05.865Z",
+    "scopeKey": "PRISM-EQ::price_triggered_halt::shock_severe",
+    "traceId": "AUTO-1797090538163-5QO",
+    "experimentId": "EXP-AUTO-1797090538163-5QO",
+    "ruleType": "price_triggered_halt",
+    "shockIntensity": 0.14,
+    "testedParameter": "triggerThreshold",
+    "testedValues": [
+      0.118,
+      0.13,
+      0.145
+    ],
+    "bestValue": 0.13,
+    "bestEffect": -1.5467,
+    "weakScenarios": [
+      "Pre-halt magnet selling (32%) at shock=0.14"
+    ],
+    "policyViolations": [
+      "Pre-halt magnet effect observed (18 pre-halt selling spikes across 3 runs)"
+    ],
+    "modelFailurePatterns": [
+      "Cross-model directional sign flip detected across heterogeneous cohorts"
+    ],
+    "verdictClassification": "MODEL-DEPENDENT",
+    "summary": "Best triggerThreshold=0.13 (Δ=-1.5467 ₹; verdict=MODEL-DEPENDENT)."
+  },
+  {
+    "memoryId": "MEM-1797091426210-c3k7",
+    "createdAt": "2026-12-12T16:03:46.210Z",
+    "scopeKey": "PRISM-EQ::price_triggered_halt::shock_severe",
+    "traceId": "AUTO-1797091411041-VBN",
+    "experimentId": "EXP-AUTO-1797091411041-VBN",
+    "ruleType": "price_triggered_halt",
+    "shockIntensity": 0.14,
+    "testedParameter": "triggerThreshold",
+    "testedValues": [
+      0.118,
+      0.13,
+      0.145
+    ],
+    "bestValue": 0.13,
+    "bestEffect": -1.5467,
+    "weakScenarios": [
+      "Pre-halt magnet selling (32%) at shock=0.14"
+    ],
+    "policyViolations": [
+      "Pre-halt magnet effect observed (18 pre-halt selling spikes across 3 runs)"
+    ],
+    "modelFailurePatterns": [
+      "Cross-model directional sign flip detected across heterogeneous cohorts"
+    ],
+    "verdictClassification": "MODEL-DEPENDENT",
+    "summary": "Best triggerThreshold=0.13 (Δ=-1.5467 ₹; verdict=MODEL-DEPENDENT)."
+  },
+  {
+    "memoryId": "MEM-1797092476969-8ysg",
+    "createdAt": "2026-12-12T16:21:16.969Z",
+    "scopeKey": "PRISM-EQ::price_triggered_halt::shock_severe",
+    "traceId": "AUTO-1797092473446-AWK",
+    "experimentId": "EXP-AUTO-1797092473446-AWK",
+    "ruleType": "price_triggered_halt",
+    "shockIntensity": 0.14,
+    "testedParameter": "triggerThreshold",
+    "testedValues": [
+      0.07,
+      0.1,
+      0.14
+    ],
+    "bestValue": 0.1,
+    "bestEffect": -0.3067,
+    "weakScenarios": [
+      "Pre-halt magnet selling (32%) at shock=0.14"
+    ],
+    "policyViolations": [
+      "Pre-halt magnet effect observed (19 pre-halt selling spikes across 3 runs)"
+    ],
+    "modelFailurePatterns": [],
+    "verdictClassification": "MODEL-DEPENDENT",
+    "summary": "Best triggerThreshold=0.1 (Δ=-0.3067 ₹; verdict=MODEL-DEPENDENT)."
+  },
+  {
+    "memoryId": "MEM-1797092481010-borh",
+    "createdAt": "2026-12-12T16:21:21.010Z",
+    "scopeKey": "PRISM-EQ::price_triggered_halt::shock_severe",
+    "traceId": "AUTO-1797092477751-WZM",
+    "experimentId": "EXP-AUTO-1797092477751-WZM",
+    "ruleType": "price_triggered_halt",
+    "shockIntensity": 0.14,
+    "testedParameter": "triggerThreshold",
+    "testedValues": [
+      0.088,
+      0.1,
+      0.115
+    ],
+    "bestValue": 0.115,
+    "bestEffect": -1.5433,
+    "weakScenarios": [
+      "Pre-halt magnet selling (32%) at shock=0.14"
+    ],
+    "policyViolations": [
+      "Pre-halt magnet effect observed (13 pre-halt selling spikes across 3 runs)"
+    ],
+    "modelFailurePatterns": [],
+    "verdictClassification": "MODEL-DEPENDENT",
+    "summary": "Best triggerThreshold=0.115 (Δ=-1.5433 ₹; verdict=MODEL-DEPENDENT)."
+  }
+]

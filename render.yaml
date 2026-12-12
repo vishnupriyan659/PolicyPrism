@@ -1,0 +1,38 @@
+services:
+  - type: web
+    name: policyprism-backend
+    runtime: node
+    plan: free
+    rootDir: .
+    buildCommand: npm install
+    startCommand: npm run start --workspace=server
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: PORT
+        value: 5000
+      - key: MONGODB_URI
+        sync: false
+      - key: CLIENT_URL
+        sync: false
+      - key: TRUEFOUNDRY_BASE_URL
+        value: https://gateway.truefoundry.ai
+      - key: TRUEFOUNDRY_API_KEY
+        sync: false
+      - key: TRUEFOUNDRY_MODEL_A
+        sync: false
+      - key: TRUEFOUNDRY_MODEL_B
+        sync: false
+      - key: TRUEFOUNDRY_MODEL_C
+        sync: false
+      - key: MAX_LLM_CALLS_PER_EXPERIMENT
+        value: 80
+      - key: MAX_GLOBAL_LLM_CALLS
+        value: 400
+      - key: DEMO_MODE
+        value: false
+      - key: REQUIRE_ADMIN_TOKEN_FOR_LIVE_AI
+        value: true
+      - key: ADMIN_ACCESS_TOKEN
+        sync: false
